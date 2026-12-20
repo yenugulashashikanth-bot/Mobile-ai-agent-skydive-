@@ -1,0 +1,214 @@
+<resources>
+    <string name="app_name">VoxPilot</string>
+    <string name="app_subtitle">Real-Time Voice &amp; Screen Pilot</string>
+
+    <!-- Navigation -->
+    <string name="nav_agent">Agent</string>
+    <string name="nav_control">Setup</string>
+    <string name="nav_log">Logs</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Notification Channel & Service -->
+    <string name="notification_channel_id">voxpilot_live_agent</string>
+    <string name="notification_channel_name">Live Voice &amp; Screen Agent</string>
+    <string name="notification_channel_description">Keeps VoxPilot active while capturing screen frames and streaming microphone audio.</string>
+    <string name="notification_title">VoxPilot is active</string>
+    <string name="notification_text_listening">Listening for voice commands &amp; observing screen</string>
+    <string name="notification_text_paused">Session paused — tap to resume</string>
+    <string name="notification_text_acting">Executing screen action…</string>
+    <string name="notification_action_stop">Stop</string>
+
+    <!-- Accessibility Service -->
+    <string name="accessibility_service_label">VoxPilot Screen Control</string>
+    <string name="accessibility_service_summary">Allows VoxPilot to read screen layout and perform taps, swipes, and text input when you ask.</string>
+    <string name="accessibility_service_description">VoxPilot uses the Accessibility API solely when you initiate an active voice command to inspect visible UI controls and perform requested gestures such as tapping, scrolling, typing, or navigating back. You can pause or disable access at any time.</string>
+
+    <!-- Agent Console -->
+    <string name="agent_status_standby">Standby</string>
+    <string name="agent_status_listening">Listening</string>
+    <string name="agent_status_thinking">Analyzing</string>
+    <string name="agent_status_acting">Acting</string>
+    <string name="agent_status_error">Attention</string>
+    <string name="agent_orb_cd">VoxPilot live neural orb</string>
+    <string name="agent_start_session">Start Live Session</string>
+    <string name="agent_stop_session">Stop Session</string>
+    <string name="agent_hold_to_talk">Tap to Speak</string>
+    <string name="agent_stop_listening">Stop Mic</string>
+    <string name="agent_command_placeholder">Ask VoxPilot to inspect or control the screen…</string>
+    <string name="agent_send_cd">Send command</string>
+    <string name="agent_mic_cd">Toggle voice command</string>
+    <string name="agent_capture_now">Capture Screen</string>
+    <string name="agent_execute_plan">Execute Action</string>
+    <string name="agent_dismiss_plan">Dismiss</string>
+    <string name="agent_readiness_banner">Complete required permissions in Setup to enable live capture &amp; control.</string>
+    <string name="agent_open_setup">Open Setup</string>
+    <string name="agent_ready_badge">Ready</string>
+    <string name="agent_partial_badge">%1$d/%2$d Ready</string>
+    <string name="agent_latest_capture_cd">Latest captured screen frame</string>
+    <string name="agent_no_capture_hint">No screen frame captured yet. Start a live session or grant Accessibility to capture on demand.</string>
+    <string name="agent_speaking_label">Speaking response</string>
+    <string name="agent_empty_history">Your live voice commands and screen actions will appear here.</string>
+    <string name="agent_pending_action_title">Proposed Screen Action</string>
+    <string name="agent_quick_prompt_1">What is on my screen?</string>
+    <string name="agent_quick_prompt_2">Scroll down smoothly</string>
+    <string name="agent_quick_prompt_3">Go back to previous</string>
+    <string name="agent_quick_prompt_4">Open home screen</string>
+
+    <!-- Setup / Permissions Screen -->
+    <string name="setup_title">Capabilities &amp; Services</string>
+    <string name="setup_subtitle">Android runtime permissions, foreground service status, and accessibility binding.</string>
+    <string name="perm_mic_title">Microphone (RECORD_AUDIO)</string>
+    <string name="perm_mic_desc">Captures live voice amplitude telemetry and spoken commands for the microphone foreground service.</string>
+    <string name="perm_notif_title">Notifications (POST_NOTIFICATIONS)</string>
+    <string name="perm_notif_desc">Required on Android 13+ to display the persistent LiveAgentService control notification.</string>
+    <string name="perm_overlay_title">Floating Overlay (SYSTEM_ALERT_WINDOW)</string>
+    <string name="perm_overlay_desc">Renders the draggable VoxPilot status orb on top of other apps while active.</string>
+    <string name="perm_accessibility_title">Screen Control (AgentAccessibilityService)</string>
+    <string name="perm_accessibility_desc">Bound to @xml/accessibility_service_config for UI node inspection, gestures, and screenshots.</string>
+    <string name="perm_projection_title">Screen Capture (MediaProjection)</string>
+    <string name="perm_projection_desc">Streams display frames via LiveAgentService (foregroundServiceType mediaProjection|microphone).</string>
+    <string name="action_grant">Grant</string>
+    <string name="action_enable">Enable</string>
+    <string name="action_granted">Active</string>
+    <string name="action_request">Request</string>
+    <string name="action_test_overlay">Toggle Overlay</string>
+    <string name="service_specs_title">Declared Manifest Components</string>
+
+    <!-- Logs Screen -->
+    <string name="logs_title">Action Telemetry</string>
+    <string name="logs_subtitle">Live event stream across microphone, screen capture, AI planner, and accessibility bridge.</string>
+    <string name="logs_clear">Clear</string>
+    <string name="logs_empty_title">No telemetry events yet</string>
+    <string name="logs_empty_desc">Start a live session, send a command, or test permissions to inspect real-time logs here.</string>
+    <string name="logs_filter_all">All</string>
+    <string name="logs_filter_voice">Voice</string>
+    <string name="logs_filter_screen">Screen</string>
+    <string name="logs_filter_ai">AI</string>
+    <string name="logs_filter_action">Action</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Agent Preferences</string>
+    <string name="settings_subtitle">Control safety confirmation, spoken replies, overlay behavior, and capture cadence.</string>
+    <string name="pref_tts_title">Spoken Voice Replies</string>
+    <string name="pref_tts_desc">Speak VoxPilot replies aloud using Android Text-to-Speech during live sessions.</string>
+    <string name="pref_auto_exec_title">Auto-Execute Safe Actions</string>
+    <string name="pref_auto_exec_desc">Run proposed taps, scrolls, and navigation immediately without waiting for confirmation.</string>
+    <string name="pref_overlay_title">Show Floating Orb</string>
+    <string name="pref_overlay_desc">Display the compact overlay bubble when LiveAgentService runs (requires overlay permission).</string>
+    <string name="pref_include_nodes_title">Send UI Hierarchy Context</string>
+    <string name="pref_include_nodes_desc">Include visible Accessibility node labels and bounds alongside screen frames for precision targeting.</string>
+    <string name="pref_interval_title">Frame Capture Interval</string>
+    <string name="pref_interval_label">%1$d ms</string>
+    <string name="pref_sdk_title">Runtime Targets</string>
+    <string name="pref_sdk_value">minSdk 26 · targetSdk 35 · Jetpack Compose</string>
+    <string name="pref_model_title">AI Planning Engine</string>
+    <string name="pref_model_value">gemini-4-hydrogen (fallback: gemini-3.5-flash-lite)</string>
+
+    <!-- Error / Status Messages -->
+    <string name="error_mic_denied">Microphone permission is required for live voice input.</string>
+    <string name="error_overlay_denied">Grant overlay permission in system settings to show the floating orb.</string>
+    <string name="error_accessibility_off">Enable VoxPilot Screen Control in Accessibility settings to dispatch gestures.</string>
+    <string name="error_projection_denied">Screen capture permission was cancelled.</string>
+    <string name="error_action_failed">Accessibility action could not be executed.</string>
+    <string name="overlay_cd">VoxPilot floating assistant orb</string>
+
+    <!-- Single-Screen Onboarding Control Panel -->
+    <string name="panel_subtitle">Complete each step to activate live voice &amp; screen control.</string>
+    <string name="badge_granted">Granted</string>
+    <string name="badge_missing">Missing</string>
+    <string name="badge_live">Live</string>
+    <string name="badge_paused">Paused</string>
+    <string name="steps_progress">%1$d of 4 Granted</string>
+    <string name="step_mic_title">Microphone permission</string>
+    <string name="step_mic_desc">Stream voice commands with RECORD_AUDIO and barge-in detection.</string>
+    <string name="step_overlay_title">Display over other apps</string>
+    <string name="step_overlay_desc">Draw floating highlights, confirmation prompts, and Stop/Pause pill.</string>
+    <string name="step_accessibility_title">Accessibility Service</string>
+    <string name="step_accessibility_desc">Inspect UI nodes and dispatch taps, swipes, and text input.</string>
+    <string name="step_projection_title">Screen capture consent</string>
+    <string name="step_projection_desc">Share frames at 1 FPS via MediaProjection for visual guidance.</string>
+    <string name="action_open_settings">Settings</string>
+    <string name="action_allow">Allow</string>
+    <string name="action_start_skydive">Start Skydive Agent</string>
+    <string name="action_stop_skydive">Stop Skydive Agent</string>
+    <string name="action_lock_screen">Lock Screen</string>
+    <string name="action_lock_screen_cd">Lock and turn off screen immediately</string>
+    <string name="transcript_title">Live Transcript</string>
+    <string name="transcript_mode_live">Full-Duplex Live</string>
+    <string name="transcript_mode_standby">Voice &amp; Text Ready</string>
+    <string name="transcript_empty">Tap the mic to speak or type below to guide the agent in the same session.</string>
+    <string name="transcript_you">You</string>
+    <string name="transcript_agent">Agent</string>
+    <string name="transcript_listening">Listening…</string>
+    <string name="error_overlay_missing">Could not open overlay settings on this device.</string>
+
+    <!-- Google Sign-In / Login Screen -->
+    <string name="login_tagline">Your AI Screen Agent</string>
+    <string name="login_subtitle">Speak naturally, see everything on screen, and control apps hands-free with encrypted local sign-in.</string>
+    <string name="login_feature_voice">Full-duplex voice &amp; live screen vision</string>
+    <string name="login_feature_control">Autonomous taps, swipes &amp; multi-step flows</string>
+    <string name="login_feature_privacy">Session encrypted with Android Keystore</string>
+    <string name="login_continue_google">Continue with Google</string>
+    <string name="login_signing_in">Signing in…</string>
+    <string name="login_footer_note">Signed-in tokens stay encrypted on your device. VoxPilot connects to Gemini Live only after sign-in.</string>
+    <string name="login_error_missing_client_id">GOOGLE_WEB_CLIENT_ID is not configured yet. Add your OAuth 2.0 Web Client ID in the AI Studio Secrets panel.</string>
+    <string name="login_error_cancelled">Sign-in was cancelled. Tap Continue with Google when you are ready.</string>
+    <string name="login_error_no_credential">No Google account is available for sign-in on this device. Add or sync a Google account in Settings, verify your OAuth SHA-1/package matches, or continue locally with an API key.</string>
+    <string name="login_error_oauth_mismatch">Google Play Services or OAuth configuration mismatch. Confirm your Android OAuth client (package + APK SHA-1) and Web Client ID belong to the same Google Cloud project.</string>
+    <string name="login_error_provider_unavailable">Google Credential Manager is unavailable or outdated on this device. Update Google Play Services or continue locally with an API key.</string>
+    <string name="login_error_failed">Google Sign-In failed. Check your OAuth configuration and SHA-1 fingerprint.</string>
+    <string name="login_error_invalid_token">Could not read your Google ID credential. Please try again.</string>
+    <string name="login_open_account_settings">Open Account Settings</string>
+    <string name="login_continue_locally">Continue locally / API Key</string>
+    <string name="login_local_sheet_title">Continue Locally</string>
+    <string name="login_local_sheet_desc">Enter a local profile name and optionally paste your own Gemini API key. Everything stays encrypted on this device via Android Keystore.</string>
+    <string name="login_local_name_label">Display Name</string>
+    <string name="login_local_name_default">Local User</string>
+    <string name="login_local_key_label">Gemini API Key (optional)</string>
+    <string name="login_local_key_helper">You can also add or update your key later inside API Key Settings.</string>
+    <string name="login_local_submit">Enter VoxPilot</string>
+    <string name="login_brand_logo_cd">VoxPilot app emblem</string>
+
+    <!-- Profile Menu & Optional BYOK API Key Settings -->
+    <string name="profile_menu_cd">Account menu for %1$s</string>
+    <string name="profile_avatar_cd">Google profile photo</string>
+    <string name="profile_api_key_settings">API Key Settings</string>
+    <string name="profile_reauth_google">Re-authorize Google</string>
+    <string name="profile_sign_out">Sign Out / Switch Account</string>
+    <string name="profile_local_badge">Local profile</string>
+    <string name="auth_mode_oauth">Google OAuth Bearer active</string>
+    <string name="auth_mode_oauth_expired">OAuth token expired — re-authorize</string>
+    <string name="auth_mode_custom_key">Using custom encrypted API key</string>
+    <string name="auth_mode_local_no_key">Local profile — add a Gemini API key</string>
+    <string name="api_key_dialog_title">Gemini API Key Fallback</string>
+    <string name="api_key_dialog_desc">Optionally paste your own Gemini API key as a direct fallback if your Google account does not have Generative Language API access enabled. It is encrypted locally with Android Keystore.</string>
+    <string name="api_key_input_label">Custom Gemini API Key</string>
+    <string name="api_key_input_placeholder">AIza…</string>
+    <string name="api_key_status_custom">Using custom encrypted key</string>
+    <string name="api_key_status_default">Using signed-in Google OAuth token</string>
+    <string name="api_key_save">Save &amp; Connect</string>
+    <string name="api_key_clear">Use Google OAuth</string>
+    <string name="api_key_cancel">Cancel</string>
+    <string name="api_key_saved_banner">Custom Gemini API key saved securely on this device.</string>
+    <string name="api_key_cleared_banner">Switched back to your signed-in Google OAuth account.</string>
+    <string name="api_key_toggle_visibility_cd">Toggle API key visibility</string>
+    <string name="api_key_empty_error">Enter a valid Gemini API key or tap Use Google OAuth.</string>
+
+    <!-- OAuth Setup Instruction Card & Inline Recovery Prompt -->
+    <string name="login_setup_title">Google OAuth Setup Required</string>
+    <string name="login_setup_desc">Add GOOGLE_WEB_CLIENT_ID before signing in with your Google account:</string>
+    <string name="login_setup_step_1">1. Open Google Cloud Console → APIs &amp; Services → Credentials.</string>
+    <string name="login_setup_step_2">2. Create an OAuth 2.0 Web Client ID (and an Android Client ID with package %1$s and your SHA-1).</string>
+    <string name="login_setup_step_3">3. Enable the Generative Language API and add the generative-language scope to your OAuth consent screen.</string>
+    <string name="login_setup_step_4">4. Set GOOGLE_WEB_CLIENT_ID in the AI Studio Secrets panel and rebuild.</string>
+    <string name="login_copy_package">Copy Package Name</string>
+    <string name="login_package_copied">Package name copied</string>
+    <string name="login_oauth_denied">Google account signed in, but Gemini Live access was not authorized. Tap Retry to grant permission.</string>
+    <string name="login_oauth_token_missing">No OAuth access token was returned. You can retry authorization or use a Gemini API key after sign-in.</string>
+    <string name="auth_recovery_title">Google Account Access Needed (%1$d)</string>
+    <string name="auth_recovery_title_generic">Connection Authorization Needed</string>
+    <string name="auth_recovery_reauth">Retry / Re-authorize</string>
+    <string name="auth_recovery_paste_key">Paste API Key</string>
+    <string name="auth_recovery_reauthed">Google OAuth token refreshed. Reconnecting…</string>
+    <string name="auth_recovery_dismiss_cd">Dismiss authorization alert</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "VoxPilot",
+  "description": "Real-time voice and screen-control agent for Android with live screen capture, microphone streaming, overlay orb, and accessibility actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
